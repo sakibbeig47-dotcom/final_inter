@@ -5,8 +5,9 @@ import { Mona_Sans } from "next/font/google";
 import "./globals.css";
 
 const monaSans = Mona_Sans({
-  variable: "--font-mona-sans",
+  weight: ["200","400","700","900"],
   subsets: ["latin"],
+  fallback: ["sans-serif"], // add fallback
 });
 
 export const metadata: Metadata = {

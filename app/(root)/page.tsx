@@ -1,8 +1,8 @@
 import Link from "next/link";
-import Image from "next/image";
-
+import Image from "next/image"; 
 import { Button } from "@/components/ui/button";
 import InterviewCard from "@/components/InterviewCard";
+
 
 import { getCurrentUser } from "@/lib/actions/auth.action";
 import {
@@ -48,6 +48,7 @@ async function Home() {
         <h2>Your Interviews</h2>
 
         <div className="interviews-section">
+        
           {hasPastInterviews ? (
             userInterviews?.map((interview) => (
               <InterviewCard
